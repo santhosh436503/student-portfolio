@@ -3,9 +3,9 @@
 ## About Me
 I am Santhosh L, a third-year B.Tech Artificial Intelligence
 and Data Science student at Sri Venkateswara College of Engineering.
+I am passionate about programming, artificial intelligence, and
+developing practical projects.I need to improve my skills in machine learning and i would like to solve the technical problems. 
 
-This portfolio website is developed as part of my one-month
-internship task at Altruisty.
 
 ## Technologies Used
 - HTML
